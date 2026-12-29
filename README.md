@@ -1,4 +1,4 @@
-# Hi, I'm Youssef Magdy 👋
+# Hi, I'm Yosef Magdy 👋
 
 🎓 Second-year **Artificial Intelligence** student at the Faculty of Computers and Information, **Damanhour National University** (Egypt)
 
